@@ -1,0 +1,41 @@
+{
+  "areas": [
+    {
+      "id": "id-1765282705818-dkqypnxi7",
+      "name": "Město Plzeň",
+      "description": "Plzeň (v němčině a dalších jazycích Pilsen) je statutární město na západě Čech a metropole Plzeňského kraje. Leží na soutoku řek Mže, Radbuza, Úhlava a Úslava, z nichž vzniká řeka Berounka. Žije zde přibližně 188 tisíc[1] obyvatel a je tak čtvrtým největším městem v Česku. V plzeňské aglomeraci žije přes 300 tisíc obyvatel, více než 50 % obyvatel Plzeňského kraje.[6]\n\nPlzeň je známá jako průmyslové a pivovarnické město. Společnost Škoda Transportation a další firmy pokračují v tradici strojírenského podniku Škoda, na druhé straně krajské metropole jsou pak v jednom závodě situovány pivovary Plzeňský Prazdroj, ve kterém byla 5. října 1842 uvařena první várka plzeňského světlého spodně kvašeného ležáku a který dal vzniknout všem pivům typu Pils, Pilsner a Pilsener, a Gambrinus. Plzeň má i podstatný kulturní význam. Nacházejí se tu početné kulturní domy a divadla. Ve městě sídlí také biskupství plzeňské diecéze. Vysoké školství zastupují Západočeská univerzita a Lékařská fakulta Univerzity Karlovy. V roce 2015 byla Plzeň (společně s belgickým Monsem) Evropským hlavním městem kultury. Současné historické jádro města má pravidelnou síť ulic s obdélníkovým náměstím Republiky uprostřed (139 × 193 m), jemuž vévodí katedrála sv. Bartoloměje s nejvyšší kostelní věží v Česku.\n(Wikipedia 9.12. 2025)",
+      "type": "city",
+      "latitude": 49.7468972,
+      "longitude": 13.3774758,
+      "radius": 7600,
+      "notificationTitle": "Vítejte v Plzni!",
+      "notificationBody": "Místo původu této aplikace!",
+      "imageUrl": "https://foto.turistika.cz/foto/30002/107596/lrg_pohled_svacek.jpg",
+      "updatedAt": 1765282705818,
+      "deleted": false
+    }
+  ],
+  "locations": [
+    {
+      "id": "id-1765283018272-8r01qufp2",
+      "name": "Techtower",
+      "description": "Bývalý pivovar na Světovaru fungoval mezi roky 1910 a 1932. Ve své době byl nejmodernějším pivovarem v Rakousko-Uhersku a doznal i značných exportních úspěchů. Areál byl rozdělen do tří bloků postavených z železobetonu s využitím moderní techniky. Jednotlivé bloky byly propojené vlečkou, výhodou byla blízká trať na České Budějovice. Kromě varny a strojovny, sklepů, stáčírny a všech dalších potřebných prostor pro vaření piva byla v areálu i administrativní budova, kantýna a zaměstnanecké byty. Když po Velké hospodářské krizi ztratil pivovar exportní příležitosti, omezil výstav a v roce 1932 ho koupila konkurence – První plzeňský akciový pivovar – dnešní Gambrinus. Poté sloužil areál na Světovaru jako lahvovna a později jako sklady.\n\nPůvodní projekt Cultural Factory, který měl areál proměnit v centrum Evropského hlavního města kultury Plzeň 2015, nakonec nahradilo DEPO2015. Své proměny se tak areál Světovaru dočkal až nyní, kdy pod názvem TechTower poskytuje zázemí začínajícím podnikatelům, start-upům, studentům a všem nadšencům do technologií.\n\n(https://industryopen.cz/mista/techtower-plzen/ 9.12. 2025)",
+      "areaId": "id-1765282705818-dkqypnxi7",
+      "latitude": 49.7292103,
+      "longitude": 13.4090631,
+      "radius": 300,
+      "notificationTitle": "Techtower (SIT PLZEŇ)",
+      "notificationBody": "Místo technologických novinek",
+      "imageUrl": "https://www.sitmp.cz/app/uploads/323708496_561874065828830_2513984462846859531_n.jpg",
+      "additionalInfo": {
+        "Otevírací doba recepce": "7:00 - 17:00"
+      },
+      "updatedAt": 1765283018272,
+      "deleted": false
+    }
+  ],
+  "deleted": {
+    "areas": [],
+    "locations": []
+  }
+}
